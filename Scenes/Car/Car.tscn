@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b7yvc0pjj1e00"]
+
+[ext_resource type="Script" uid="uid://c7wptq8fdtqfg" path="res://Scenes/Car/Car.gd" id="1_6tdsx"]
+[ext_resource type="Texture2D" uid="uid://b7wmt1hcagsow" path="res://Assets/Images/CarRed.png" id="1_fnsqd"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6tdsx"]
+
+[node name="Car" type="Area2D" unique_id=682827975]
+script = ExtResource("1_6tdsx")
+
+[node name="Image" type="Sprite2D" parent="." unique_id=1797799786]
+rotation = 1.5707964
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_fnsqd")
+
+[node name="HitBox" type="CollisionShape2D" parent="." unique_id=113969299]
+rotation = 1.5707964
+scale = Vector2(1.2, 1.2)
+shape = SubResource("CapsuleShape2D_6tdsx")
